@@ -1,5 +1,5 @@
 # Skate
-
+made entirely in Onshape for the Hack Club YSWS scraps
 # what is it?
 
 The CAD is a mini-sized skate park for you to have fun with your friends! Includes 2 skateboards, some ramps, and a bowl.
